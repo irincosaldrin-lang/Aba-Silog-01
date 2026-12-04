@@ -11,7 +11,7 @@ const MENU = [
     price: 110,
     short: "Marinated beef tapa, garlic rice, fried egg",
     long: "Savory marinated beef tapa, seared until caramelized at the edges. Served with fragrant garlic rice and a sunny-side-up egg.",
-    img: "images/tapsilog.jpg",
+    img: "tapsilog.jpg",
     bestseller: true
   },
   {
@@ -20,7 +20,7 @@ const MENU = [
     price: 125,
     short: "Sweet cured pork tocino, garlic rice, egg",
     long: "Sweet cured pork tocino with sticky, caramelized edges. Served with garlic rice and a sunny-side-up egg.",
-    img: "images/tocilog.jpg",
+    img: "tocilog.jpg",
     bestseller: true
   },
   {
@@ -29,7 +29,7 @@ const MENU = [
     price: 110,
     short: "Pork longganisa (3 pcs), garlic rice, egg",
     long: "Three juicy pork longganisa sausages, browned and served with garlic rice and a sunny-side-up egg.",
-    img: "images/longsilog.jpg",
+    img: "longsilog.jpg",
     bestseller: true
   },
   {
@@ -38,7 +38,7 @@ const MENU = [
     price: 100,
     short: "Boneless bangus (milkfish), garlic rice, egg",
     long: "Golden, crisp boneless bangus (milkfish) served with garlic rice and a sunny-side-up egg.",
-    img: "images/bangsilog.jpg",
+    img: "bangsilog.jpg",
     bestseller: false
   },
   {
@@ -47,7 +47,7 @@ const MENU = [
     price: 95,
     short: "Hotdog, garlic rice, egg",
     long: "Classic Filipino breakfast hotdog, lightly seared and served with garlic rice and a sunny-side-up egg.",
-    img: "images/hotsilog.jpg",
+    img: "hotsilog.jpg",
     bestseller: false
   }
 ];
